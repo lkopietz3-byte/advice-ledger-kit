@@ -1,6 +1,6 @@
 # advice-ledger-kit
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#advice-ledger-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#advice-ledger-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 A small, zero-dependency TypeScript library for checking a recommender
 against what happened after people acted on its advice. It has two parts:
